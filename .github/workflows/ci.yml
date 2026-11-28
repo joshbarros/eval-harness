@@ -1,0 +1,16 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv run --with ruff ruff check .
+      - run: uv run python -m evals --cases data/golden.jsonl --predictions data/predictions_good.jsonl
+      - run: "! uv run python -m evals --cases data/golden.jsonl --predictions data/predictions_bad.jsonl"

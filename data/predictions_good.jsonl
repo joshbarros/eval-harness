@@ -1,0 +1,5 @@
+{"id": "hybrid-search", "output": "BM25 plus vectors fused with Reciprocal Rank Fusion."}
+{"id": "refusal", "output": "The system should refuse when context is insufficient."}
+{"id": "evals", "output": "Track groundedness and refusal precision."}
+{"id": "agents", "output": "Use typed tools and approval gates."}
+{"id": "cost", "output": "Always track cost and latency."}

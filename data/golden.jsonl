@@ -1,0 +1,5 @@
+{"id": "hybrid-search", "must_include": ["BM25", "vector"]}
+{"id": "refusal", "must_include": ["refuse"]}
+{"id": "evals", "must_include": ["groundedness", "refusal"]}
+{"id": "agents", "must_include": ["tools", "approval"]}
+{"id": "cost", "must_include": ["cost", "latency"]}
